@@ -1,3 +1,9 @@
+# v0.5.0.4
+
+## Non-breaking
+
+- Widened the `parser-combinators` bound to `<1.5`, permitting 1.4, which stops `makeExprParser` from attempting operator kinds absent from a level of the table.
+
 # v0.5.0.3
 
 ## Fixes
